@@ -1,1 +1,1 @@
-learning computer vision(CV)
+learning Computer Vision(CV)
